@@ -5,8 +5,9 @@
 <h1 align="center">Hi, I'm <code>slhaf</code></h1>
 
 <p align="center">
-  College student · Java / Kotlin developer · Building agent systems and tools
+  Undergraduate student · Agent systems · JVM-first developer
 </p>
+
 
 <p align="center">
   <picture>
@@ -20,7 +21,7 @@
     />
     <img height="160" src="https://stats.slhaf.work/api?username=slhaf&show_icons=true&theme=default&hide_border=true" />
   </picture>
-    <picture>
+  <picture>
     <source
       srcset="https://stats.slhaf.work/api/top-langs/?username=slhaf&layout=compact&theme=tokyonight&hide_border=true"
       media="(prefers-color-scheme: dark)"
@@ -33,33 +34,42 @@
   </picture>
 </p>
 
-
 ## About
 
-I'm a college student focused on agent systems, runtime design, and developer tools.
+I'm interested in long-running AI agents, runtime architecture, memory/context systems, and developer tools that connect models with real environments.
 
-Right now, I'm building **[Partner](https://github.com/slhaf/Partner)**, an experimental agent system, and working on a modular AI-assisted search project.
+Most of my recent work is around building agent runtimes and the local infrastructure needed to make them usable: context assembly, memory recall, action execution, tool calling, MCP integration, local command agents, notifications, and workflow automation.
 
 ## Current Focus
 
-- **Partner**
-  - agent runtime
-  - cognition pipeline
-  - scheduler / action refactor
+- **[Partner](https://github.com/slhaf/Partner)**
+  - long-context interaction and memory organization
+  - action chain scheduling, execution, and correction
+  - modular JVM/Kotlin agent runtime design
 
-- **slhaf-search (experimental)**
-  - search API design
-  - provider abstraction
-  - backend structure
+- **[AgenticGPT](https://github.com/slhaf/AgenticGPT)**
+  - Rust Hub + local agent for remote command execution
+  - MCP / Custom GPT Actions integration
+  - notebook handoff, notification channels, and local workflow tooling
+
+- **Developer tooling experiments**
+  - AI-assisted coding workflows
+  - browser / job-search automation
+  - self-hosted services and Linux-first daily development
 
 ## Tech
 
-- **Languages**: Java, Kotlin, Python
-- **Environment & Tools**: Linux, Docker, Git
+- **Languages**
+  - **Primary**: Java, Kotlin
+  - **Also using**: Rust, Python, TypeScript
+
+- **Agent & LLM tooling**: MCP, tool calling, OpenAI-compatible APIs, workflow automation
+- **Environment**: Linux, Docker, Git, self-hosted services
 
 ## Devices
 
-- **slhaf-laptop**: Arch Linux · DELL G15 5520 (seems old but enough for development)
-- **slhaf-tablet**: Arch Linux · ThinkPad X1 Tablet Gen 3 (great for remote development over Tailscale with a power bank)  
-- **slhaf-server**: Ubuntu · OrangePi 3B (with a portable wifi, providing public ipv6 access)
-- **slhaf-mobile**: Redmi Note 12 Turbo (I don't like it, but it's cheap) 
+- **slhaf-laptop**: Arch Linux · DELL G15 5520 · main development machine
+- **slhaf-tablet**: Arch Linux · ThinkPad X1 Tablet Gen 3 · remote development and lightweight work
+- **slhaf-server**: Ubuntu · OrangePi 3B · self-hosted services and public IPv6 access
+- **slhaf-mobile**: Redmi Note 12 Turbo · daily Android device
+- ***slhaf-node***: Evoxt VPS · AgenticGPT Hub deployment and remote networking
